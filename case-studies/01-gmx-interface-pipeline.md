@@ -91,7 +91,7 @@ Outputs: 2 CSV summaries + 3 publication figures at 300 DPI.
 ## Links
 
 - **Repository:** [github.com/latifarxrf/gmx-interface-pipeline](https://github.com/latifarxrf/gmx-interface-pipeline)
-- **Key commit:** `8b39139` (CI workflow + badge), `3405580` (initial pipeline implementation)
+- **Key commit:** `c232584` (CI workflow + badge), `852bae7` (initial pipeline implementation)
 - **Data summary:** `outputs/summary_comparative.csv`, `outputs/summary_per_run.csv`
 - **Figures:** `outputs/fig1_rmsd_stability.png`, `outputs/fig2_interfacial_contact.png`,
   `outputs/fig3_z_density_profile.png`
