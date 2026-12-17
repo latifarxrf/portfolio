@@ -42,7 +42,7 @@ and graduate research opportunities.
 
 ## Featured Work
 
-### 1. [gmx-interface-pipeline](</case-studies/01-gmx-interface-pipeline.html>) — Interfacial MD analysis pipeline
+### 1. [gmx-interface-pipeline](</case-studies/01-gmx-interface-pipeline/>) — Interfacial MD analysis pipeline
 
 [![CI](https://github.com/latifarxrf/gmx-interface-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/latifarxrf/gmx-interface-pipeline/actions/workflows/ci.yml)
 
@@ -56,7 +56,7 @@ multi-replica GROMACS `.xvg` trajectories at molecule–oxide interfaces.
 
 → [Repository](https://github.com/latifarxrf/gmx-interface-pipeline)
 
-### 2. [Laviz Notch](</case-studies/03-laviz-notch.html>) — Native Windows top-notch HUD (Pure Rust)
+### 2. [Laviz Notch](</case-studies/03-laviz-notch/>) — Native Windows top-notch HUD (Pure Rust)
 
 A Windows 11/10 always-on-top notch HUD built with the `windows` crate + Direct2D / Direct3D 11 /
 DirectComposition / DirectWrite, optimised for a 15–35 MB idle footprint and offline-first operation.
@@ -67,7 +67,7 @@ DirectComposition / DirectWrite, optimised for a 15–35 MB idle footprint and o
   embedded SBOM (`cargo auditable`), runtime smoke test — **11/11 gates PASS**
 - 785 KB release binary · 48.8 MB working set · **0 TCP / 0 UDP** observed at runtime
 
-### 3. [MD TiO₂ + peptide manuscript](</case-studies/04-md-tio2-jkr.html>) — interfacial retention study
+### 3. [MD TiO₂ + peptide manuscript](</case-studies/04-md-tio2-jkr/>) — interfacial retention study
 
 Molecular-dynamics study of short-peptide retention at a rutile TiO₂(110) surface under a
 pentanol-enriched interface, using paired clean/contaminated control systems with
@@ -90,7 +90,7 @@ explicit revenue targets.
 - **Pillar 3 — Small-data R&D:** `mat-formulation-opt` — Process–Structure–Property pipelines with
   uncertainty-aware optimisation *(planned)*
 
-→ [Public roadmap](</roadmap/12-month-roadmap.html>)
+→ [Public roadmap](</roadmap/12-month-roadmap/>)
 
 ---
 
