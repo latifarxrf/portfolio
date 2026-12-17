@@ -1,7 +1,7 @@
 ---
+layout: default
 title: "Farhan Nur Huda"
-subtitle: "Nanotechnology & Materials Engineering · Scientific Data Pipelines"
-description: "Portfolio engineering: reproducible pipelines for interfacial molecular dynamics and FAIR experimental characterization data."
+permalink: /
 ---
 
 # Farhan Nur Huda
@@ -42,9 +42,9 @@ and graduate research opportunities.
 
 ## Featured Work
 
-### 1. `gmx-interface-pipeline` — Interfacial MD analysis pipeline
+### 1. [gmx-interface-pipeline](</case-studies/01-gmx-interface-pipeline.html>) — Interfacial MD analysis pipeline
+
 [![CI](https://github.com/latifarxrf/gmx-interface-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/latifarxrf/gmx-interface-pipeline/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 
 Automated extraction, distribution-aware aggregation, and publication-grade visualisation for
 multi-replica GROMACS `.xvg` trajectories at molecule–oxide interfaces.
@@ -54,12 +54,11 @@ multi-replica GROMACS `.xvg` trajectories at molecule–oxide interfaces.
 - Paired `cosolvent − clean` deltas across replicates
 - 54-file deterministic synthetic dataset (`seed=42`) — no client or NDA data
 
-→ [Repository](https://github.com/latifarxrf/gmx-interface-pipeline) ·
-[Case study](case-studies/01-gmx-interface-pipeline.md)
+→ [Repository](https://github.com/latifarxrf/gmx-interface-pipeline)
 
-### 2. Laviz Notch — Native Windows top-notch HUD (Pure Rust)
+### 2. [Laviz Notch](</case-studies/03-laviz-notch.html>) — Native Windows top-notch HUD (Pure Rust)
 
-A Windows 11/10 always-on-top notch HUD built with `windows` crate + Direct2D / Direct3D 11 /
+A Windows 11/10 always-on-top notch HUD built with the `windows` crate + Direct2D / Direct3D 11 /
 DirectComposition / DirectWrite, optimised for a 15–35 MB idle footprint and offline-first operation.
 
 - Media (SMTC + LRCLIB opt-in), Control Center with WASAPI audio mixer, bilingual settings, tray,
@@ -68,9 +67,7 @@ DirectComposition / DirectWrite, optimised for a 15–35 MB idle footprint and o
   embedded SBOM (`cargo auditable`), runtime smoke test — **11/11 gates PASS**
 - 785 KB release binary · 48.8 MB working set · **0 TCP / 0 UDP** observed at runtime
 
-→ [Case study](case-studies/03-laviz-notch.md)
-
-### 3. MD TiO₂ + peptide manuscript — interfacial retention study
+### 3. [MD TiO₂ + peptide manuscript](</case-studies/04-md-tio2-jkr.html>) — interfacial retention study
 
 Molecular-dynamics study of short-peptide retention at a rutile TiO₂(110) surface under a
 pentanol-enriched interface, using paired clean/contaminated control systems with
@@ -79,8 +76,6 @@ n = 3 replicates and careful claim calibration.
 - Manuscript submitted to a SINTA-2 journal, December 2026
 - Key methodological contribution: diagnosing and correcting a 3D-Ewald dipole artefact and
   rebuilding an asymmetric slab into a symmetric, validated one
-
-→ [Case study](case-studies/04-md-tio2-jkr.md)
 
 ---
 
@@ -95,7 +90,7 @@ explicit revenue targets.
 - **Pillar 3 — Small-data R&D:** `mat-formulation-opt` — Process–Structure–Property pipelines with
   uncertainty-aware optimisation *(planned)*
 
-→ [Public roadmap](roadmap/12-month-roadmap.md)
+→ [Public roadmap](</roadmap/12-month-roadmap.html>)
 
 ---
 

@@ -1,0 +1,13 @@
+title: "Farhan Nur Huda — Portfolio"
+description: "Nanotechnology & Materials Engineering · Scientific Data Pipelines · Computational Materials"
+author: "Farhan Nur Huda"
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+exclude:
+  - README.md
+  - LICENSE
+  - .github
+  - .gitignore
